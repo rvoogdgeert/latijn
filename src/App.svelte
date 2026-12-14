@@ -556,16 +556,16 @@
         //{ id: 345, question: "ne", answer: "niet" },
 
         //// XV
-        //{ id: 353, question: "populus", answer: "volk" },
-        //{ id: 354, question: "mortuus", answer: "dood" },
-        //{ id: 355, question: "ars", answer: "kunst" },
-        //{ id: 356, question: "imperium", answer: "macht" },
-        //{ id: 357, question: "pax", answer: "vrede" },
-        //{ id: 358, question: "fortuna", answer: "lot" },
-        //{ id: 359, question: "amicus", answer: "vriend" },
-        //{ id: 360, question: "dominus", answer: "meester" },
-        //{ id: 361, question: "accidere", answer: "gebeuren" },
-        //{ id: 362, question: "ignis", answer: "vuur" },
+        { id: 353, question: "populus", answer: "volk" },
+        { id: 354, question: "mortuus", answer: "dood" },
+        { id: 355, question: "ars", answer: "kunst" },
+        { id: 356, question: "imperium", answer: "macht" },
+        { id: 357, question: "pax", answer: "vrede" },
+        { id: 358, question: "fortuna", answer: "lot" },
+        { id: 359, question: "amicus", answer: "vriend" },
+        { id: 360, question: "dominus", answer: "meester" },
+        { id: 361, question: "accidere", answer: "gebeuren" },
+        { id: 362, question: "ignis", answer: "vuur" },
 
         //// XVI
         //{ id: 363, question: "princeps", answer: "vorst" },
@@ -604,16 +604,16 @@
         //{ id: 385, question: "adire", answer: "gaan naar" },
 
         //// XIX
-        { id: 386, question: "cena", answer: "maaltijd" },
-        { id: 387, question: "centum", answer: "honderd" },
-        { id: 388, question: "tollere", answer: "oppakken" },
-        { id: 389, question: "templum", answer: "tempel" },
-        { id: 390, question: "sedere", answer: "zitten" },
-        { id: 391, question: "terra", answer: "aarde" },
-        { id: 392, question: "regere", answer: "regeren" },
-        { id: 393, question: "(ad)iuvare", answer: "helpen" },
-        { id: 394, question: "iuvenis", answer: "jongeman" },
-        { id: 395, question: "via", answer: "weg" },
+        //{ id: 386, question: "cena", answer: "maaltijd" },
+        //{ id: 387, question: "centum", answer: "honderd" },
+        //{ id: 388, question: "tollere", answer: "oppakken" },
+        //{ id: 389, question: "templum", answer: "tempel" },
+        //{ id: 390, question: "sedere", answer: "zitten" },
+        //{ id: 391, question: "terra", answer: "aarde" },
+        //{ id: 392, question: "regere", answer: "regeren" },
+        //{ id: 393, question: "(ad)iuvare", answer: "helpen" },
+        //{ id: 394, question: "iuvenis", answer: "jongeman" },
+        //{ id: 395, question: "via", answer: "weg" },
 
         //// XX
         //{ id: 396, question: "amare", answer: "liefhebben" },
