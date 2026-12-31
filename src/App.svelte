@@ -474,16 +474,16 @@
         { id: 275, question: "cognoscere", answer: "leren kennen" },
 
         //// VIII
-        { id: 276, question: "cupere", answer: "willen" },
-        { id: 277, question: "tamen", answer: "toch" },
-        { id: 278, question: "capere", answer: "nemen" },
-        { id: 279, question: "ceteri", answer: "overige" },
-        { id: 280, question: "a, ab +abl", answer: "vanaf" },
-        { id: 281, question: "de +abl", answer: "vanaf" },
-        { id: 282, question: "an", answer: "of" },
-        { id: 283, question: "ducere", answer: "leiden" },
-        { id: 284, question: "cum +abl", answer: "samen met" },
-        { id: 285, question: "cum +ind", answer: "wanneer" },
+        //{ id: 276, question: "cupere", answer: "willen" },
+        //{ id: 277, question: "tamen", answer: "toch" },
+        //{ id: 278, question: "capere", answer: "nemen" },
+        //{ id: 279, question: "ceteri", answer: "overige" },
+        //{ id: 280, question: "a, ab +abl", answer: "vanaf" },
+        //{ id: 281, question: "de +abl", answer: "vanaf" },
+        //{ id: 282, question: "an", answer: "of" },
+        //{ id: 283, question: "ducere", answer: "leiden" },
+        //{ id: 284, question: "cum +abl", answer: "samen met" },
+        //{ id: 285, question: "cum +ind", answer: "wanneer" },
         
         //// IX
         //{ id: 286, question: "e, ex +abl",answer:"uit" },
