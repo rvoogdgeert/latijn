@@ -545,26 +545,27 @@
         //{ id: 334, question: "sicut", answer: "zoals" },
         //{ id: 335, question: "qui, quae, quod", answer: "die dat wie" },
 
-        // XIV
-        { id: 338, question: "licet mihi", answer: "het is mij toegestaan" },
-        { id: 339, question: "sub", answer: "onder" },
-        { id: 340, question: "pauci", answer: "weinig" },
-        { id: 341, question: "vivere", answer: "leven" },
-        { id: 342, question: "agere", answer: "brengen" },
-        { id: 343, question: "mittere", answer: "sturen" },
-        { id: 344, question: "vel", answer: "of" },
-        { id: 345, question: "ne", answer: "niet" }
+        //// XIV
+        //{ id: 338, question: "licet mihi", answer: "het is mij toegestaan" },
+        //{ id: 339, question: "sub", answer: "onder" },
+        //{ id: 340, question: "pauci", answer: "weinig" },
+        //{ id: 341, question: "vivere", answer: "leven" },
+        //{ id: 342, question: "agere", answer: "brengen" },
+        //{ id: 343, question: "mittere", answer: "sturen" },
+        //{ id: 344, question: "vel", answer: "of" },
+        //{ id: 345, question: "ne", answer: "niet" }//
+
         //// XV
-        //{ id: 353, question: "populus", answer: "volk" },
-        //{ id: 354, question: "mortuus", answer: "dood" },
-        //{ id: 355, question: "ars", answer: "kunst" },
-        //{ id: 356, question: "imperium", answer: "macht" },
-        //{ id: 357, question: "pax", answer: "vrede" },
-        //{ id: 358, question: "fortuna", answer: "lot" },
-        //{ id: 359, question: "amicus", answer: "vriend" },
-        //{ id: 360, question: "dominus", answer: "meester" },
-        //{ id: 361, question: "accidere", answer: "gebeuren" },
-        //{ id: 362, question: "ignis", answer: "vuur" },
+        { id: 353, question: "populus", answer: "volk" },
+        { id: 354, question: "mortuus", answer: "dood" },
+        { id: 355, question: "ars", answer: "kunst" },
+        { id: 356, question: "imperium", answer: "macht" },
+        { id: 357, question: "pax", answer: "vrede" },
+        { id: 358, question: "fortuna", answer: "lot" },
+        { id: 359, question: "amicus", answer: "vriend" },
+        { id: 360, question: "dominus", answer: "meester" },
+        { id: 361, question: "accidere", answer: "gebeuren" },
+        { id: 362, question: "ignis", answer: "vuur" },
 
         //// XVI
         //{ id: 363, question: "princeps", answer: "vorst" },
